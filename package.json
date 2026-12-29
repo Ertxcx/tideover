@@ -1,0 +1,12 @@
+{
+  "name": "tideover",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Know what you can spend today and still make it to payday.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test"
+  }
+}

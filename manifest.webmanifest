@@ -1,0 +1,10 @@
+{
+  "name": "Tideover",
+  "short_name": "Tideover",
+  "description": "Know what you can spend today and still make it to payday.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
